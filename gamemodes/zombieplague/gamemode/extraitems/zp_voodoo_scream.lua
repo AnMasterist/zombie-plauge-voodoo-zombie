@@ -1,5 +1,5 @@
 ExtraItem.ID = "ZPZombieVoodoo"
-ExtraItem.Name = "Voodoo scream"
+ExtraItem.Name = "ExtraItemZombieVoodooName"
 ExtraItem.Price = 1
 ExtraItem.Type = ITEM_ZOMBIE
 ExtraItem.Order = 20
